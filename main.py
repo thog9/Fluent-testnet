@@ -63,23 +63,10 @@ async def run_nftcollection(language: str):
     from scripts.nftcollection import run_nftcollection as nftcollection_run
     await nftcollection_run(language)
 
-async def run_wrapFluent(language: str):
-    from scripts.wrapFluent import run_wrapFluent as wrapFluent_run
-    await wrapFluent_run(language)
-
-async def run_swapsynthra(language: str):
-    from scripts.swapsynthra import run_swapsynthra as swapsynthra_run
-    await swapsynthra_run(language)
-
 async def run_mintomnihub(language: str):
     from scripts.mintomnihub import run_mintomnihub as mintomnihub_run
     await mintomnihub_run(language)
-
-async def run_liquidity(language: str):
-    from scripts.liquidity import run_liquidity as liquidity_run
-    await liquidity_run(language)
-
-
+    
 async def cmd_exit(language: str):
     print_border(f"Exiting...", Fore.GREEN)
     sys.exit(0)
@@ -90,10 +77,7 @@ SCRIPT_MAP = {
     "deploytoken": run_deploytoken,
     "sendtoken": run_sendtoken,
     "nftcollection": run_nftcollection,
-    "wrapFluent": run_wrapFluent,
-    "swapsynthra": run_swapsynthra,
     "mintomnihub": run_mintomnihub,
-    "liquidity": run_liquidity,
     "exit": cmd_exit
 }
 
