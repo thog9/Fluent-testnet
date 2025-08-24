@@ -66,6 +66,10 @@ async def run_nftcollection(language: str):
 async def run_mintomnihub(language: str):
     from scripts.mintomnihub import run_mintomnihub as mintomnihub_run
     await mintomnihub_run(language)
+
+async def run_mintsweephaus(language: str):
+    from scripts.mintsweephaus import run_mintsweephaus as mintsweephaus_run
+    await mintsweephaus_run(language)
     
 async def cmd_exit(language: str):
     print_border(f"Exiting...", Fore.GREEN)
@@ -78,6 +82,7 @@ SCRIPT_MAP = {
     "sendtoken": run_sendtoken,
     "nftcollection": run_nftcollection,
     "mintomnihub": run_mintomnihub,
+    "mintsweephaus": run_mintsweephaus,
     "exit": cmd_exit
 }
 
@@ -90,6 +95,7 @@ def get_available_scripts(language):
             {"name": "4. Send Token ERC20 ngẫu nhiên hoặc File (addressERC20.txt) | Fluent Testnet", "value": "sendtoken"},
             
             {"name": "5. Mint NFT Fluent x OmniHub → OmniHub │ Fluent Testnet", "value": "mintomnihub", "locked": True},
+            {"name": "6. Mint NFT Uomi → Sweep Haus | Fluent Testnet", "value": "mintsweephaus", "locked": True},
 
             
         
@@ -103,7 +109,7 @@ def get_available_scripts(language):
             {"name": "4. Send Token ERC20 Random or File (addressERC20.txt) | Fluent Testnet", "value": "sendtoken"},
             
             {"name": "5. Mint NFT Fluent x OmniHub → OmniHub │ Fluent Testnet", "value": "mintomnihub", "locked": True},
-
+            {"name": "6. Mint NFT Uomi → Sweep Haus | Fluent Testnet", "value": "mintsweephaus", "locked": True},
             
             {"name": "X. Exit", "value": "exit"},
         ]
