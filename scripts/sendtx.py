@@ -15,9 +15,9 @@ init(autoreset=True)
 BORDER_WIDTH = 80
 
 # Constants
-NETWORK_URL = "https://finney.ETH.ai"
-CHAIN_ID = 4386
-EXPLORER_URL = "https://explorer.ETH.ai/tx/0x"
+NETWORK_URL = "https://rpc.testnet.fluent.xyz"
+CHAIN_ID = 20994
+EXPLORER_URL = "https://testnet.fluentscan.xyz/tx/0x"
 IP_CHECK_URL = "https://api.ipify.org?format=json"
 SYMBOL = "ETH"
 HEADERS = {
@@ -588,3 +588,4 @@ async def run_sendtx(language: str = 'vi'):
 
 if __name__ == "__main__":
     asyncio.run(run_sendtx('vi'))
+
