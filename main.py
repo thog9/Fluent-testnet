@@ -74,6 +74,10 @@ async def run_mintsweephaus(language: str):
 async def run_conftnft(language: str):
     from scripts.conftnft import run_conftnft as conftnft_run
     await conftnft_run(language)
+
+async def run_domain(language: str):
+    from scripts.domain import run_domain as domain_run
+    await domain_run(language)
     
 async def cmd_exit(language: str):
     print_border(f"Exiting...", Fore.GREEN)
@@ -88,6 +92,7 @@ SCRIPT_MAP = {
     "mintomnihub": run_mintomnihub,
     "mintsweephaus": run_mintsweephaus,
     "conftnft": run_conftnft,
+    "domain": run_domain,
     "exit": cmd_exit
 }
 
@@ -102,6 +107,7 @@ def get_available_scripts(language):
             {"name": "5. Mint NFT Fluent x OmniHub → OmniHub │ Fluent Testnet", "value": "mintomnihub", "locked": True},
             {"name": "6. Mint NFT Fluent Forge → Sweep Haus | Fluent Testnet", "value": "mintsweephaus", "locked": True},
             {"name": "7. Mint NFT Community Member of Fluent → ConftApp │ Fluent Testnet", "value": "conftnft", "locked": True},
+            {"name": "8. Mint Domain │ Fluent Testnet", "value": "domain", "locked": True},
 
             {"name": "X. Exit", "value": "exit"},
             
@@ -115,6 +121,7 @@ def get_available_scripts(language):
             {"name": "5. Mint NFT Fluent x OmniHub → OmniHub │ Fluent Testnet", "value": "mintomnihub", "locked": True},
             {"name": "6. Mint NFT Fluent Forge → Sweep Haus | Fluent Testnet", "value": "mintsweephaus", "locked": True},
             {"name": "7. Mint NFT Community Member of Fluent → ConftApp │ Fluent Testnet", "value": "conftnft", "locked": True},
+            {"name": "8. Mint Domain │ Fluent Testnet", "value": "domain", "locked": True},
             
             {"name": "X. Exit", "value": "exit"},
         ]
