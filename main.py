@@ -100,7 +100,7 @@ def get_available_scripts(language):
             {"name": "4. Send Token ERC20 ngẫu nhiên hoặc File (addressERC20.txt) | Fluent Testnet", "value": "sendtoken"},
             
             {"name": "5. Mint NFT Fluent x OmniHub → OmniHub │ Fluent Testnet", "value": "mintomnihub", "locked": True},
-            {"name": "6. Mint NFT Uomi → Sweep Haus | Fluent Testnet", "value": "mintsweephaus", "locked": True},
+            {"name": "6. Mint NFT Fluent Forge → Sweep Haus | Fluent Testnet", "value": "mintsweephaus", "locked": True},
             {"name": "7. Mint NFT Community Member of Fluent → ConftApp │ Fluent Testnet", "value": "conftnft", "locked": True},
 
             {"name": "X. Exit", "value": "exit"},
@@ -113,7 +113,7 @@ def get_available_scripts(language):
             {"name": "4. Send Token ERC20 Random or File (addressERC20.txt) | Fluent Testnet", "value": "sendtoken"},
             
             {"name": "5. Mint NFT Fluent x OmniHub → OmniHub │ Fluent Testnet", "value": "mintomnihub", "locked": True},
-            {"name": "6. Mint NFT Uomi → Sweep Haus | Fluent Testnet", "value": "mintsweephaus", "locked": True},
+            {"name": "6. Mint NFT Fluent Forge → Sweep Haus | Fluent Testnet", "value": "mintsweephaus", "locked": True},
             {"name": "7. Mint NFT Community Member of Fluent → ConftApp │ Fluent Testnet", "value": "conftnft", "locked": True},
             
             {"name": "X. Exit", "value": "exit"},
